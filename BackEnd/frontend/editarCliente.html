@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actualizar Cliente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Actualizar Cliente</h2>
+
+    <form id="buscarForm">
+      <label for="idBuscar">ID del Cliente:</label>
+      <input type="number" id="idBuscar" required placeholder="Ingrese ID">
+      <button type="submit">Buscar</button>
+      <button onclick="regresar()">Regresar</button>
+    </form>
+
+    <form id="updateForm" style="display:none;">
+      <input type="hidden" id="idCliente">
+
+      <label for="nitCliente">NIT:</label>
+      <input type="text" id="nitCliente" required>
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required>
+
+      <label for="direccion">Dirección:</label>
+      <input type="text" id="direccion">
+
+      <label for="telefono">Teléfono:</label>
+      <input type="number" id="telefono">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email">
+
+      <label for="observacion">Observación:</label>
+      <textarea id="observacion"></textarea>
+
+      <button type="submit">Guardar Cambios</button>
+      <button type="button" id="btnClear">Limpiar</button>
+    </form>
+
+    <div id="msg" class="message"></div>
+  </div>
+
+  <script src="update.js"></script>
+  <script>
+    function regresar(){
+        window.location.href = "menu.html";
+    }
+  </script>
+</body>
+</html>

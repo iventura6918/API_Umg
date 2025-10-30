@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal - Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Clientes</h1>
+        <p>Selecciona una opción para continuar:</p>
+
+        <div class="menu-buttons">
+            <button onclick="irACrear()">➕ Crear Cliente</button>
+            <button onclick="irAEditar()">✏️ Editar Cliente</button>
+            <button onclick="irAListar()">📋 Listar Clientes</button>
+        </div>
+    </div>
+
+    <script>
+        function irACrear() {
+            window.location.href = "clientes.html";
+        }
+
+        function irAEditar() {
+            window.location.href = "editarCliente.html";
+        }
+
+        function irAListar() {
+            window.location.href = "listaClientes.html";
+        }
+    </script>
+</body>
+</html>

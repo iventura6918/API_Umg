@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listado de Clientes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Listado de Clientes</h1>
+    <div id="msg" class="message"></div>
+
+    <table id="tablaClientes">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>NIT</th>
+          <th>Nombre</th>
+          <th>Dirección</th>
+          <th>Teléfono</th>
+          <th>Email</th>
+          <th>Observación</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+
+    <button id="btnRefrescar">Actualizar lista</button>
+    <button onclick="regresar()">Regresar</button>
+  </div>
+
+  <script src="app_clientes.js"></script>
+  <script>
+    function regresar(){
+        window.location.href = "menu.html"
+    }
+  </script>
+</body>
+</html>

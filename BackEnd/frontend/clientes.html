@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crear Cliente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="banner-small">
+      <img src="img/banner.jpg" alt="Banner" />
+    </div>
+
+    <div class="card">
+      <h2>Crear Cliente</h2>
+
+      <form id="clienteForm">
+        <div class="row">
+          <label for="nitCliente">NIT</label>
+          <input id="nitCliente" name="nitCliente" type="text" required />
+        </div>
+
+        <div class="row">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required />
+        </div>
+
+        <div class="row">
+          <label for="direccion">Dirección</label>
+          <input id="direccion" name="direccion" type="text" />
+        </div>
+
+        <div class="row">
+          <label for="telefono">Teléfono</label>
+          <input id="telefono" name="telefono" type="tel" />
+        </div>
+
+        <div class="row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" />
+        </div>
+
+        <div class="row">
+          <label for="observacion">Observación</label>
+          <textarea id="observacion" name="observacion" rows="3"></textarea>
+        </div>
+
+        <div class="actions">
+          <button id="btnSubmit" type="submit">Crear</button>
+          <button id="btnClear" type="button" class="secondary">Limpiar</button>
+          <button onclick="regresar()" type="button" class="secondary">Regresar</button>
+        </div>
+
+        <div id="msg" class="message" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    function regresar(){
+        window.location.href = "menu.html";
+    }
+  </script>
+</body>
+</html>
